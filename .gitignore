@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Datos pesados (CSVs de Kaggle)
+data/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Variables de entorno / credenciales
+.env
+
+# Configuracion local del editor
+.vscode/
